@@ -31,8 +31,9 @@
                 </button>
                 <div id="navbar-menu" aria-labelledby="navbar-toggle">
                     <ul class="navbar-links">
-                        <li class="navbar-item"><a class="navbar-link" href="Home.html">Home</a></li>
-                        <li class="navbar-item"><a class="navbar-link" href="Login.html">Login</a></li>
+                        <li class="navbar-item"><a class="navbar-link" href="Home.php">Home</a></li>
+                        <li class="navbar-item"><a class="navbar-link" href="Login.php">Login</a></li>
+                        <li class="navbar-item"><a class="navbar-link" href="about.php">about</a></li>
                     </ul>
                 </div>
             </nav>

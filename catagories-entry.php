@@ -8,7 +8,7 @@
     <!-- Boxicons CDN Link -->
     <link href="https://unpkg.com/boxicons@2.0.7/css/boxicons.min.css" rel="stylesheet" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>kategori bibit Entry</title>
+    <title>jenis bibit Entry</title>
 </head>
 
 <body>
@@ -19,20 +19,20 @@
         </div>
         <ul class="nav-links">
             <li>
-                <a href="Dashboard.html">
+                <a href="Dashboard.php">
                     <i class="bx bx-grid-alt"></i>
                     <span class="links_name">Dashboard</span>
                 </a>
             </li>
             <li>
-                <a href="catagories.html">
+                <a href="catagories.php">
                     <i class="bx bx-box"></i>
                     <span class="links_name">catagories </span>
                  </a>
          
             </li>
             <li>
-                <a href="transection.html">
+                <a href="transection.php">
                     <i class="bx bx-list-ul"></i>
                     <span class="links_name">transaksi</span>
                  </a>
@@ -52,14 +52,14 @@
                 <i class="bx bx-menu sidebarBtn"></i>
             </div>
             <div class="profile-details">
-                <span class="admin_name"> FShop</span>
+                <span class="admin_name"> Bibit </span>
             </div>
         </nav>
         <div class="home-content">
-            <h3>Input kategori Bibit </h3>
+            <h3>Input Jenis  Bibit </h3>
             <div class="form-login">
                 <form action="">
-                    <label for="nama"> kategori bibit </label>
+                    <label for="nama"> Jenis  bibit </label>
                     <input class="input" type="text" name="nama" id="nama" placeholder="kategori bibit" />
                     <label for="email"> Harga bibit  </label>
                     <input class="input" type="text" name="harga" id="harga" placeholder="Harga bibit" />

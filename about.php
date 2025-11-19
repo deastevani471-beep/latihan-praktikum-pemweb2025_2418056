@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Search - B1Bit_PTM</title>
+  <title>About - B1Bit_PTM</title>
   <style>
     body {
       font-family: Arial, sans-serif;
       margin: 0;
       padding: 0;
-      background: #f9f9f9;
+      background: white;
     }
 
     nav {
@@ -48,28 +48,21 @@
       color: #00ff00;
     }
 
-    .search-box {
+    .about {
+      padding: 80px 20px;
       text-align: center;
-      margin-top: 100px;
     }
 
-    .search-box input {
-      padding: 10px;
-      width: 300px;
-      font-size: 16px;
+    .about h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
     }
 
-    .search-box button {
-      padding: 10px 20px;
-      font-size: 16px;
-      background: #00a000;
-      color: white;
-      border: none;
-      cursor: pointer;
-    }
-
-    .search-box button:hover {
-      background: #008000;
+    .about p {
+      max-width: 600px;
+      margin: auto;
+      font-size: 18px;
+      color: #333;
     }
   </style>
 </head>
@@ -78,17 +71,20 @@
   <nav>
     <div class="logo">B1Bit_PTM</div>
     <ul>
-      <li><a href="home.html">Home</a></li>
-      <li><a href="search.html">Search</a></li>
-      <li><a href="about.html">About</a></li>
+      <li><a href="Home.php">Home</a></li>
+      <li><a href="search.php">Search</a></li>
+      <li><a href="about.php">about</a></li>
     </ul>
   </nav>
 
-  <div class="search-box">
-    <h2>Cari Informasi</h2>
-    <input type="text" placeholder="Masukkan kata kunci...">
-    <button>Cari</button>
-  </div>
+  <section class="about">
+    <h2>Tentang Kami</h2>
+    <p>
+      B1Bit_PTM adalah platform yang mendukung para petani untuk beradaptasi dengan teknologi modern. 
+      Tujuan kami adalah membantu meningkatkan produktivitas pertanian melalui inovasi digital, 
+      informasi terkini, dan solusi tepat guna.
+    </p>
+  </section>
 
 </body>
 </html>

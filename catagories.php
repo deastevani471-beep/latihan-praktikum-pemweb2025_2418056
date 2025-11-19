@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8" />
     <link rel="icon" href="assets/icon.png" />
@@ -8,41 +7,41 @@
     <!-- Boxicons CDN Link -->
     <link href="https://unpkg.com/boxicons@2.0.7/css/boxicons.min.css" rel="stylesheet" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>transaksi</title>
+    <title>User</title>
 </head>
-
 <body>
     <div class="sidebar">
         <div class="logo-details">
             <i class="bx bx-category"></i>
-            <span class="logo_name"> Bibit</span>
+            <span class="logo_name">Bibit</span>
         </div>
         <ul class="nav-links">
             <li>
-                <a href="Dashboard.html">
+                <a href="Dashboard.php">
                     <i class="bx bx-grid-alt"></i>
                     <span class="links_name">Dashboard</span>
                 </a>
             </li>
             <li>
-                <a href="catagories.html">
+                <a href="catagories.php">
                     <i class="bx bx-box"></i>
                     <span class="links_name">catagories </span>
                  </a>
          
             </li>
             <li>
-                <a href="transection.html">
+                <a href="transection.php">
                     <i class="bx bx-list-ul"></i>
                     <span class="links_name">transaksi</span>
                  </a>
          
             </li>
             <li>
-                <a href="#">
-                    <i class="bx bx-log-out"></i>
-                    <span class="links_name">Log out</span>
+                <a href="logout.php">
+                   <i class="bx bx-log-out"></i>
+                  <span class="links_name">Log out</span>
                 </a>
+
             </li>
         </ul>
     </div>
@@ -52,37 +51,31 @@
                 <i class="bx bx-menu sidebarBtn"></i>
             </div>
             <div class="profile-details">
-                <span class="admin_name">Bibit</span>
+                <span class="admin_name"> Bibit</span>
             </div>
         </nav>
         <div class="home-content">
-            <h3>transaksi</h3>
+            <h3>jenis Bibit </h3>
             <button type="button" class="btn btn-tambah">
-                <a href="transection-entry.html">Tambah Data</a>
+                <a href="catagories-entry.php">Tambah Data</a>
             </button>
             <table class="table-data">
                 <thead>
                     <tr>
-                        <th style="width: 20%">Tanggal</th>
-                        <th style="width: 20%">Produk</th>
-                        <th style="width: 20%">Jumlah</th>
-                        <th style="width: 20%">Total </th>
+                        <th style="width: 20%">jenis bibit</th>
+                        <th style="width: 20%">Harga</th>
                         <th>Action</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <td>23 agustus 2028</td>
-                        <td>Bibit padi</td>
-                        <td>2</td>
-                        <td>40.000</td>
+                        <td>Bibit Padi</td>
+                        <td><20.000></RP></td>
                         <td><a href="">Edit</a> | <a href="">Hapus</a></td>
                     </tr>
                     <tr>
-                        <td>24 agustus 2028</td>
-                        <td>Bibit Sayur</td>
-                        <td>3</td>
-                        <td>45.000</td>
+                        <td>Bibit sayur</td>
+                        <td><15.000></RP></td>
                         <td><a href="">Edit</a> | <a href="">Hapus</a></td>
                     </tr>
                 </tbody>
