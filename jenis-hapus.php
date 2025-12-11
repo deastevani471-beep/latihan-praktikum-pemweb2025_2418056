@@ -10,7 +10,7 @@
     ";
   }
 
-  $sql = "SELECT * FROM tb_jenis WHERE id = '$id'";
+  $sql = "SELECT * FROM tb_stok WHERE id = '$id'";
   $result = mysqli_query($koneksi, $sql);
   $data = mysqli_fetch_assoc($result);
 
@@ -23,7 +23,7 @@
 <html lang="en">
 <head>
    <meta charset="UTF-8" />
-   <link rel="stylesheet" href="admin.css" />
+   <link rel="stylesheet" href="assets/css/Admin.css" />
    <!-- Boxicons CDN Link -->
    <link
 	href="https://unpkg.com/boxicons@2.0.7/css/boxicons.min.css"
@@ -53,7 +53,7 @@
 	   <li>
 		<a href="transaksi.php">
 		   <i class="bx bx-list-ul"></i>
-		   <span class="links_name">Transaction</span>
+		   <span class="links_name">transaksi</span>
 		</a>
 	   </li>
 	   <li>

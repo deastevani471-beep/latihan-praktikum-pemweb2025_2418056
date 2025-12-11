@@ -22,7 +22,7 @@
           </button>
           <div id="navbar-menu" aria-labelledby="navbar-toggle">
             <ul class="navbar-links">
-                <li class="navbar-item"><a class="navbar-link" href="Home.php">Home</a></li>
+                <li class="navbar-item"><a class="navbar-link" href="index.php">Home</a></li>
                 <li class="navbar-item"><a class="navbar-link" href="login.php">Login</a></li>
                 <li class="navbar-item"><a class="navbar-link" href="Register.php">daftar</a></li>
                 <li class="navbar-item"><a class="navbar-link" href="about.php">about</a></li>
@@ -31,17 +31,17 @@
         </nav>
       </header>
       <main>
-    <form class="form-login" action="Dashboard.php" method="post">
+    <form class="form-login" action="login-proses.php" method="post">
         <h3>Login</h3>
         <p>Login Jika anda Sudah memiliki Akun</p>
         
         <label for="username-input">Username</label>
-        <input class="input" type="text" name="username" id="username-input" placeholder="Username" required />
+        <input class="input" type="text" name="username" id="username" placeholder="Username" required />
         
         <label for="password-input">Password</label>
-        <input class="input" type="password" name="password" id="password-input" placeholder="Password" required />
+        <input class="input" type="password" name="password" id="password" placeholder="Password" required />
         
-        <button class="button" type="submit" name="tombol">Login</button>
+        <button class="button" type="submit" name="login">Login</button>
         
         <p id="info"></p>
         

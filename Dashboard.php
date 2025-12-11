@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -14,7 +15,7 @@
     <div class="sidebar">
         <div class="logo-details">
             <i class="bx bx-category"></i>
-            <span class="logo_name">Bibit</span>
+            <span class="logo_name">TokoBibit</span>
         </div>
         <ul class="nav-links">
             <li>
@@ -24,14 +25,14 @@
                 </a>
             </li>
             <li>
-                <a href="catagories.php">
+                <a href="jenis.php">
                     <i class="bx bx-box"></i>
-                    <span class="links_name">catagories</span>
+                    <span class="links_name">jenis</span>
                  </a>
          
             </li>
             <li>
-                <a href="transection.php">
+                <a href="transaksi.php">
                     <i class="bx bx-list-ul"></i>
                     <span class="links_name">transaksi</span>
                  </a>

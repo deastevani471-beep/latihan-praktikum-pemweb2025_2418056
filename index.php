@@ -31,7 +31,7 @@
                 </button>
                 <div id="navbar-menu" aria-labelledby="navbar-toggle">
                     <ul class="navbar-links">
-                        <li class="navbar-item"><a class="navbar-link" href="Home.php">Home</a></li>
+                        <li class="navbar-item"><a class="navbar-link" href="index.php">Home</a></li>
                         <li class="navbar-item"><a class="navbar-link" href="Login.php">Login</a></li>
                         <li class="navbar-item"><a class="navbar-link" href="about.php">about</a></li>
                     </ul>
@@ -70,8 +70,8 @@
                 <div class="slide">
                     <img src="assets/images/Bibit padi.jpg" alt="Bibit Padi">
                     <div class="caption">
-                        <h2>Bibit Bunga Hias</h2>
-                        <p>Percantik tamanmu dengan warna-warna indah.</p>
+                        <h2>Bibit Padi</h2>
+                        <p>Pilihan terbaik bibit unggul.</p>
                     </div>
                 </div>
 

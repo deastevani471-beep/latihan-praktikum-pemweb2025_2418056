@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8" />
     <link rel="icon" href="assets/icon.png" />
-    <link rel="stylesheet" href="admin.css" />
+    <link rel="stylesheet" href="assets/css/Admin.css" />
     <link href="https://unpkg.com/boxicons@2.0.7/css/boxicons.min.css" rel="stylesheet" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Admin TokoBibit</title>
@@ -26,7 +27,7 @@
             <li>
                 <a href="jenis.php">
                     <i class="bx bx-box"></i>
-                    <span class="links_name">jenis Bibit </span>
+                    <span class="links_name">jenis</span>
                  </a>
          
             </li>

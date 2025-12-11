@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8" />
     <link rel="icon" href="assets/icon.png" />
@@ -7,13 +8,14 @@
     <!-- Boxicons CDN Link -->
     <link href="https://unpkg.com/boxicons@2.0.7/css/boxicons.min.css" rel="stylesheet" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>User</title>
+    <title>jenis bibit Entry</title>
 </head>
+
 <body>
     <div class="sidebar">
         <div class="logo-details">
             <i class="bx bx-category"></i>
-            <span class="logo_name">Bibit</span>
+            <span class="logo_name"> Bibit</span>
         </div>
         <ul class="nav-links">
             <li>
@@ -30,18 +32,17 @@
          
             </li>
             <li>
-                <a href="transection.php">
+                <a href="transaksi.php">
                     <i class="bx bx-list-ul"></i>
                     <span class="links_name">transaksi</span>
                  </a>
          
             </li>
             <li>
-                <a href="logout.php">
-                   <i class="bx bx-log-out"></i>
-                  <span class="links_name">Log out</span>
+                <a href="#">
+                    <i class="bx bx-log-out"></i>
+                    <span class="links_name">Log out</span>
                 </a>
-
             </li>
         </ul>
     </div>
@@ -51,35 +52,24 @@
                 <i class="bx bx-menu sidebarBtn"></i>
             </div>
             <div class="profile-details">
-                <span class="admin_name"> Bibit</span>
+                <span class="admin_name"> Bibit </span>
             </div>
         </nav>
         <div class="home-content">
-            <h3>jenis Bibit </h3>
-            <button type="button" class="btn btn-tambah">
-                <a href="catagories-entry.php">Tambah Data</a>
-            </button>
-            <table class="table-data">
-                <thead>
-                    <tr>
-                        <th style="width: 20%">jenis bibit</th>
-                        <th style="width: 20%">Harga</th>
-                        <th>Action</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Bibit Padi</td>
-                        <td><20.000></RP></td>
-                        <td><a href="">Edit</a> | <a href="">Hapus</a></td>
-                    </tr>
-                    <tr>
-                        <td>Bibit sayur</td>
-                        <td><15.000></RP></td>
-                        <td><a href="">Edit</a> | <a href="">Hapus</a></td>
-                    </tr>
-                </tbody>
-            </table>
+            <h3>Input Jenis  Bibit </h3>
+            <div class="form-login">
+                <form action="jenis-proses.php" method="post" enctype="multipart/form-data">
+                    <label for="bibit"> Jenis bibit </label>
+                    <input class="input" type="text" name="bibit" id="bibit" placeholder="kategori bibit" />
+                    <label for="stok_bibit"> stok_bibit  </label>
+                    <input class="input" type="text" name="stok_bibit" id="stok_bibit" placeholder="stok" />
+                    <label for="harga"> Harga bibit  </label>
+                    <input class="input" type="text" name="harga" id="harga" placeholder="harga bibit" />
+                    <button type="submit" class="btn btn-simpan" name="simpan">
+                        Simpan
+                    </button>
+                </form>
+            </div>
         </div>
     </section>
     <script>

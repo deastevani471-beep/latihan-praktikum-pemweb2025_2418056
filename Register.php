@@ -23,7 +23,7 @@
                 </button>
                 <div id="navbar-menu" aria-labelledby="navbar-toggle">
                     <ul class="navbar-links">
-                        <li class="navbar-item"><a class="navbar-link" href="Home.php">Home</a></li>
+                        <li class="navbar-item"><a class="navbar-link" href="index.php">Home</a></li>
                         <li class="navbar-item"><a class="navbar-link" href="login.php">Login</a></li>
                         <li class="navbar-item"><a class="navbar-link" href="Register.php">Daftar</a></li>
                     </ul>
@@ -32,14 +32,16 @@
         </header>
         <main>
             <div class="form-login">
+                <form action="register-proses.php" method="post">
                 <h3>Daftar</h3>
                 <label for="">Masukkan Email</label>
-                <input class="input" type="text" name="email" placeholder="Masukkan Email" />
+                <input class="input" type="text" name="username" placeholder="Masukkan Email" />
                 <label for="">Masukkan Username</label>
-                <input class="input" type="text" name="username" placeholder="Nama Lengkap" />
+                <input class="input" type="text" name="email" placeholder="Nama Lengkap" />
                 <label for="">Password</label>
                 <input class="input" type="password" name="password" placeholder="Password" />
-                <button class="button" type="submit" onclick="myFunction()">Daftar</button>
+                <button class="button" type="submit" name="daftar">Daftar</button>
+                </form>
                 <p id="info"></p>
                 <script>
                     function myFunction() {
@@ -54,6 +56,7 @@
                     }
                 </script>
             </div>
+            
         </main>
     </center>
 </body>

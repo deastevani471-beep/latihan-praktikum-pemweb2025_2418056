@@ -2,13 +2,13 @@
 include 'koneksi.php';
 
 if(isset($_POST['simpan'])) {
-    $jenis = $_POST['jenis'];
+    $bibit = $_POST['bibit'];
+    $stok_bibit = $_POST['stok_bibit'];
     $harga = $_POST['harga'];
     
-    var_dump($jenis, $harga);
 
-    $sql = "INSERT INTO tb_jenis VALUES(NULL, '$jenis', '$harga')";
-    if(empty($jenis) || empty($harga)) {
+    $sql = "INSERT INTO tb_stok VALUES(NULL,'$bibit', '$stok_bibit' , '$harga')";
+    if(empty($bibit) || empty($stok_bibit) || empty($harga)) {
         echo "
             <script>
                 alert('Pastikan Anda Mengisi Semua Data');
@@ -31,15 +31,15 @@ if(isset($_POST['simpan'])) {
         ";
     }
 }elseif(isset($_POST['edit'])) {
-    $id = $_POST['id'];
-    $jenis = $_POST['jenis'];
+    $bibit  = $_POST['bibit'];
+    $stok_bibit = $_POST['stok_bibit'];
     $harga = $_POST['harga'];
 
 
-    $sql = "UPDATE tb_jenis SET 
-            jenis = '$jenis',
-            harga = '$harga'
-            WHERE id = $id 
+    $sql = "UPDATE tb_stok SET 
+            bibit = '$bibit',
+            stok_bibit = '$stok_bibit'
+            WHERE harga = $harga 
             ";
 
     if(mysqli_query($koneksi, $sql)) {
@@ -58,9 +58,9 @@ if(isset($_POST['simpan'])) {
         ";
     }
 }elseif(isset($_POST['hapus'])) {
-    $id = $_POST['id'];
+    $id  = $_POST['id'];
 
-    $sql = "DELETE FROM tb_jenis WHERE id = $id";
+    $sql = "DELETE FROM tb_stok WHERE id = $id";
     if(mysqli_query($koneksi, $sql)) {
         echo "
             <script>
@@ -77,5 +77,5 @@ if(isset($_POST['simpan'])) {
         ";
     }
 }else {
-    header('location: jenis.php');
+    // header('location: jenis.php');
 }

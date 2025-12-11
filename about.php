@@ -17,7 +17,7 @@
       justify-content: space-between;
       align-items: center;
       padding: 15px 30px;
-      background: rgba(0, 0, 0, 0.8);
+      background: rgba(130, 181, 124, 0.8);
     }
 
     nav .logo {
@@ -71,7 +71,7 @@
   <nav>
     <div class="logo">B1Bit_PTM</div>
     <ul>
-      <li><a href="Home.php">Home</a></li>
+      <li><a href="index.php">Home</a></li>
       <li><a href="search.php">Search</a></li>
       <li><a href="about.php">about</a></li>
     </ul>

@@ -10,21 +10,21 @@
     ";
   }
 
-  $sql = "SELECT * FROM tb_jenis WHERE id = '$id'";
+  $sql = "SELECT * FROM tb_stok WHERE id = '$id'";
   $result = mysqli_query($koneksi, $sql);
   $data = mysqli_fetch_assoc($result);
 
-	session_start();
-	if($_SESSION['username'] == null) {
-		header('location:login.php');
-	}
+	// session_start();
+	// if($_SESSION['username'] == null) {
+	// 	header('location:login.php');
+	// }
 ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
    <meta charset="UTF-8" />
-   <link rel="icon" href="assets/icon.png" />
-   <link rel="stylesheet" href="admin.css" />
+   <link rel="icon" href="assets/images/logo bibit.png" />
+   <link rel="stylesheet" href="assets/css/Admin.css" />
    <!-- Boxicons CDN Link -->
    <link
 	href="https://unpkg.com/boxicons@2.0.7/css/boxicons.min.css"
@@ -54,7 +54,7 @@
 	   <li>
 		<a href="transaksi.php">
 		   <i class="bx bx-list-ul"></i>
-		   <span class="links_name">Transaction</span>
+		   <span class="links_name">transaksi</span>
 		</a>
 	   </li>
 	   <li>
@@ -83,16 +83,25 @@
               enctype="multipart/form-data"
             >
                <input type="hidden" name="id" value="<?= $data['id'] ?>">
-               <label for="jenis">jenis</label>
+               <label for="bibit">bibit</label>
                <input
                  class="input"
                  type="text"
-                 name="jenis"
-                 id="jenis"
-                 placeholder="jenis"
-                 value="<?= $data['jenis'] ?>"
+                 name="bibit"
+                 id="bibit"
+                 placeholder="bibit"
+                 value="<?= $data['bibit'] ?>"
                />
-               <label for="jenis">harga</label>
+			   <label for="stok_bibit">stok_bibit</label>
+               <input
+                 class="input"
+                 type="text"
+                 name="stok_bibit"
+                 id="stok_bibit"
+                 placeholder="stok_bibit"
+                 value="<?= $data['stok_bibit']?>"
+               />
+               <label for="harga">harga</label>
                <input
                  class="input"
                  type="text"

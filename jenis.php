@@ -1,16 +1,11 @@
-<?php
-session_start();
-if ($_SESSION['username'] == null) {
-	header('location:login.php');
-}
-?>
+
 
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 
 <head>
 	<meta charset="UTF-8" />
-	<link rel="stylesheet" href="admin.css" />
+	<link rel="stylesheet" href="assets/css/Admin.css"/>
 	<!-- Boxicons CDN Link -->
 	<link href="https://unpkg.com/boxicons@2.0.7/css/boxicons.min.css" rel="stylesheet" />
 	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -25,25 +20,25 @@ if ($_SESSION['username'] == null) {
 		</div>
 		<ul class="nav-links">
 			<li>
-				<a href="../admin.php" class="active">
+				<a href="admin.php" class="active">
 					<i class="bx bx-grid-alt"></i>
 					<span class="links_name">Dashboard</span>
 				</a>
 			</li>
 			<li>
-				<a href="../jenis/jenis.php">
+				<a href="jenis.php">
 					<i class="bx bx-box"></i>
 					<span class="links_name">jenis</span>
 				</a>
 			</li>
 			<li>
-				<a href="../transakasi/transaksi.php">
+				<a href="transaksi.php">
 					<i class="bx bx-list-ul"></i>
-					<span class="links_name">Transaction</span>
+					<span class="links_name">transaksi</span>
 				</a>
 			</li>
 			<li>
-				<a href="../logout.php">
+				<a href="logout.php">
 					<i class="bx bx-log-out"></i>
 					<span class="links_name">Log out</span>
 				</a>
@@ -67,15 +62,16 @@ if ($_SESSION['username'] == null) {
 			<table class="table-data">
 				<thead>
 					<tr>
-						<th>jenis</th>
-						<th scope="col" style="width: 15%">harga</th>
-						<th scope="col" style="width: 20%">Action</th>
+						<th>bibit</th>
+						<th >stok_bibit</th>
+						<th >harga</th>
+						<th >Action</th>
 					</tr>
 				</thead>
 				<tbody>
 					<?php
 					include 'koneksi.php';
-					$sql = "SELECT * FROM tb_jenis";
+					$sql = "SELECT * FROM tb_stok";
 					$result = mysqli_query($koneksi, $sql);
 					if (mysqli_num_rows($result) == 0) {
 						echo "
@@ -89,13 +85,14 @@ if ($_SESSION['username'] == null) {
 					while ($data = mysqli_fetch_assoc($result)) {
 						echo "
                     <tr>
-                      <td>$data[jenis]</td>
-                      <td>$data[harga]</td>
+                      <td>$data[bibit]</td>
+                      <td>$data[stok_bibit]</td>
+					   <td>$data[harga]</td>
                       <td >
-                        <a class='btn-edit' href=jenis-edit.php?id=$data[id]>
+                        <a class='btn btn-tambah' href=jenis-edit.php?id=$data[id]>
                                Edit
                         </a> | 
-                        <a class='btn-delete' href=jenis-hapus.php?id=$data[id]>
+                        <a class='btn btn-tambah' href=jenis-hapus.php?id=$data[id]>
                             Hapus
                         </a>
                       </td>
